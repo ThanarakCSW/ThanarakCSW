@@ -71,14 +71,6 @@
 ### GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThanarakCSW&show_icons=true&bg_color=0d1117&title_color=dc2626&icon_color=dc2626&text_color=ffffff&border_color=262626&border_radius=8" alt="GitHub Stats" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThanarakCSW&layout=compact&langs_count=8&bg_color=0d1117&title_color=dc2626&text_color=ffffff&border_color=262626&border_radius=8" alt="Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=ThanarakCSW&background=0D1117&border=262626&stroke=262626&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&border_radius=8" alt="GitHub Streak" />
 </div>
 
