@@ -22,7 +22,7 @@
 ### `>` whoami
 
 <div align="center">
-  <img src="./assets/whoami.svg" width="100%" alt="Encrypted Terminal Whoami" />
+  <img src="whoami.svg" width="100%" alt="Encrypted Terminal Whoami" />
 </div>
 
 <div align="left">
