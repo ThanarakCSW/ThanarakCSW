@@ -25,6 +25,7 @@
   <img src="whoami.svg" width="100%" alt="Encrypted Terminal Whoami" />
 </div>
 
+<br />
 <div align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1000&color=9CA3AF&vCenter=true&repeat=true&width=540&height=28&lines=%24+ping+-c+4+rmutl.ac.th+-+0%25+packet+loss;%24+ip+route+show+default;%24+ssh+pokpong%40ubuntu-homelab;%24+traceroute+career.network-engineer" alt="Network Terminal Status" />
 </div>
@@ -64,16 +65,6 @@
   <br />
   <img src="https://skillicons.dev/icons?i=firebase,html,css,linux,ubuntu,docker,bash,cloudflare,git,vscode,neovim&theme=dark&perline=11" alt="Dev Stack Row 2" />
 </div>
-
----
-
-### Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[AEGIS — Network Security Lab](https://github.com/ThanarakCSW)** <!-- เปลี่ยนเป็นลิงก์ Repo จริง --> | 300-user enterprise topology with automated intrusion detection and active blocking | `Packet Tracer` `Docker` `Suricata` `Netmiko` |
-| **[Self-Hosted Home Lab](https://github.com/ThanarakCSW)** <!-- เปลี่ยนเป็นลิงก์ Repo จริง --> | Personal lab server for DNS, private networking, containers, and system monitoring | `Ubuntu` `Docker` `BIND9` `Tailscale` `Beszel` |
-| **[Full-Stack Web Projects](https://github.com/ThanarakCSW)** <!-- เปลี่ยนเป็นลิงก์ Repo จริง --> | Booking systems, inventory management, and LINE-integrated web applications | `React` `PHP` `MySQL` `Supabase` |
 
 ---
 
