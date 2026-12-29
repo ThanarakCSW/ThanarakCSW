@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="392" viewBox="0 0 620 392">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 13px; }
+    .hdr  { font-size: 12px; fill: #9CA3AF; }
+    .k    { fill: #DC2626; font-weight: 600; }
+    .p    { fill: #6B7280; }
+    .v    { fill: #F3F4F6; }
+    .em   { fill: #F87171; }
+    .dim  { fill: #3F1D1D; }
+    .sc   { fill: #DC2626; }
+    .lk   { fill: #FFFFFF; }
+  </style>
+
+  <!-- Terminal Window -->
+  <rect x="1" y="1" width="618" height="390" rx="12" fill="#0D1117" stroke="#262626" stroke-width="1.5"/>
+  <path d="M1 13 a12 12 0 0 1 12 -12 h594 a12 12 0 0 1 12 12 v26 h-618 z" fill="#161B22"/>
+  <line x1="1" y1="39" x2="619" y2="39" stroke="#262626" stroke-width="1"/>
+
+  <!-- Title Bar -->
+  <circle cx="22" cy="20" r="5" fill="#DC2626"/>
+  <circle cx="40" cy="20" r="5" fill="#4B5563"/>
+  <circle cx="58" cy="20" r="5" fill="#374151"/>
+  <g class="mono">
+    <text x="310" y="24" text-anchor="middle" class="hdr">pokpong@ubuntu-homelab: ~/whoami.yaml</text>
+    <text x="596" y="24" text-anchor="end" font-size="11" fill="#DC2626">[DECRYPTING...]<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0.4;1;0.4;1;0.4;1;0.4;0" keyTimes="0;0.05;0.10;0.15;0.20;0.25;0.30;0.35;0.400"/></text>
+    <text x="596" y="24" text-anchor="end" font-size="11" fill="#FFFFFF" opacity="0">[VERIFIED]<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.400"/></text>
+
+    <!-- Prompt -->
+    <text x="24" y="66" xml:space="preserve"><tspan fill="#DC2626">$</tspan> <tspan fill="#9CA3AF">decrypt --profile whoami.yaml </tspan><tspan fill="#DC2626">█<animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.5"/></tspan></text>
+
+    <!-- Line 0: name -->
+    <text x="24" y="98" class="dim">0x4E 61 6D 65 3A 9F 2C 7A 1E 8B 4F<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.010"/></text>
+    <text x="24" y="98" opacity="0" xml:space="preserve"><tspan class="sc">#X$%: !@Z#0*1Q K%V!01#X* (Z!01#K*)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.010;0.025"/></text>
+    <text x="24" y="98" opacity="0" xml:space="preserve"><tspan class="lk">name:</tspan><tspan class="sc"> 0X!#*@1Z %#K*01Z!@ (#*!10Z)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.025;0.040"/></text>
+    <text x="24" y="98" opacity="0" xml:space="preserve"><tspan class="lk">name: Thanarak </tspan><tspan class="sc">C#01@*!Z# (*1K0Z!)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.040;0.055"/></text>
+    <text x="24" y="98" opacity="0" xml:space="preserve"><tspan class="lk">name: Thanarak Chumsawat </tspan><tspan class="sc">(P#k!0n*)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.055;0.070"/></text>
+    <text x="24" y="98" opacity="0" xml:space="preserve"><tspan class="k">name</tspan><tspan class="p">:</tspan><tspan class="v"> Thanarak Chumsawat (Pokpong)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.070"/></text>
+
+    <!-- Line 1: education -->
+    <text x="24" y="121" class="dim">0x45 64 75 63 61 74 69 6F 6E 3A C3 7E 9A 0B 5D 2F 81<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.040"/></text>
+    <text x="24" y="121" opacity="0" xml:space="preserve"><tspan class="sc">#$%*@!01?: X.Q*!. Z* K#1$%0*X !@Z1$*0K#X% @ 1Q$!# *K!10# %@!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.040;0.055"/></text>
+    <text x="24" y="121" opacity="0" xml:space="preserve"><tspan class="lk">education: B.</tspan><tspan class="sc">Q*!. Z* K#1$%0*X !@Z1$*0K#X% @ 1Q$!# *K!10# %@!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.055;0.070"/></text>
+    <text x="24" y="121" opacity="0" xml:space="preserve"><tspan class="lk">education: B.Eng. in Software </tspan><tspan class="sc">!@Z1$*0K#X% @ 1Q$!# *K!10# %@!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.070;0.085"/></text>
+    <text x="24" y="121" opacity="0" xml:space="preserve"><tspan class="lk">education: B.Eng. in Software Engineering @ </tspan><tspan class="sc">1Q$!# *K!10# %@!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.085;0.100"/></text>
+    <text x="24" y="121" opacity="0" xml:space="preserve"><tspan class="k">education</tspan><tspan class="p">:</tspan><tspan class="v"> B.Eng. in Software Engineering @ RMUTL Chiang Mai</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.100"/></text>
+
+    <!-- Line 2: location -->
+    <text x="24" y="144" class="dim">0x4C 6F 63 61 74 69 6F 6E<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.070"/></text>
+    <text x="24" y="144" opacity="0" xml:space="preserve"><tspan class="sc">!@Z#0*1?: %X#1*Z!, K!0$*#1@</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.070;0.085"/></text>
+    <text x="24" y="144" opacity="0" xml:space="preserve"><tspan class="lk">location:</tspan><tspan class="sc"> %X#1*Z!, K!0$*#1@</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.085;0.100"/></text>
+    <text x="24" y="144" opacity="0" xml:space="preserve"><tspan class="lk">location: Lamphun, </tspan><tspan class="sc">K!0$*#1@</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.100;0.115"/></text>
+    <text x="24" y="144" opacity="0" xml:space="preserve"><tspan class="lk">location: Lamphun, Thai</tspan><tspan class="sc">*#1@</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.115;0.130"/></text>
+    <text x="24" y="144" opacity="0" xml:space="preserve"><tspan class="k">location</tspan><tspan class="p">:</tspan><tspan class="v"> Lamphun, Thailand</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.130"/></text>
+
+    <!-- Line 3: focus -->
+    <text x="24" y="167" class="dim">0x46 6F<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.100"/></text>
+    <text x="24" y="167" opacity="0"><tspan class="sc">#X$!@:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.100;0.115"/></text>
+    <text x="24" y="167" opacity="0"><tspan class="lk">f</tspan><tspan class="sc">0#%$:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.115;0.130"/></text>
+    <text x="24" y="167" opacity="0"><tspan class="lk">foc</tspan><tspan class="sc">#$:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.130;0.145"/></text>
+    <text x="24" y="167" opacity="0"><tspan class="lk">focu</tspan><tspan class="sc">*:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.145;0.160"/></text>
+    <text x="24" y="167" opacity="0"><tspan class="k">focus</tspan><tspan class="p">:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.160"/></text>
+
+    <!-- Line 4: focus[0] -->
+    <text x="40" y="190" class="dim">0x2D 45 6E 74 65 72 70 72 69 73 65 8A 3F 90<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.130"/></text>
+    <text x="40" y="190" opacity="0" xml:space="preserve"><tspan class="sc">- !X*0$#%Z1* #0%$1*!K@X * @#01$%* (0$%#, K!@#, Z!%@X)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.130;0.145"/></text>
+    <text x="40" y="190" opacity="0" xml:space="preserve"><tspan class="lk">- Enterprise </tspan><tspan class="sc">#0%$1*!K@X * @#01$%* (0$%#, K!@#, Z!%@X)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.145;0.160"/></text>
+    <text x="40" y="190" opacity="0" xml:space="preserve"><tspan class="lk">- Enterprise Networking &amp; </tspan><tspan class="sc">@#01$%* (0$%#, K!@#, Z!%@X)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.160;0.175"/></text>
+    <text x="40" y="190" opacity="0" xml:space="preserve"><tspan class="lk">- Enterprise Networking &amp; Routing (OSPF, </tspan><tspan class="sc">K!@#, Z!%@X)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.175;0.190"/></text>
+    <text x="40" y="190" opacity="0" xml:space="preserve"><tspan class="p">-</tspan><tspan class="v"> Enterprise Networking &amp; Routing (OSPF, VLAN, VXLAN)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.190"/></text>
+
+    <!-- Line 5: focus[1] -->
+    <text x="40" y="213" class="dim">0x2D 4E 65 74 77 6F 72 6B 53 65 63 75 72 69<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.160"/></text>
+    <text x="40" y="213" opacity="0" xml:space="preserve"><tspan class="sc">- @#*1$0! %#$*!0@1 % K*1!#0$@!Z (#*!0$@!% 1$#, @*!0#1$)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.160;0.175"/></text>
+    <text x="40" y="213" opacity="0" xml:space="preserve"><tspan class="lk">- Network </tspan><tspan class="sc">%#$*!0@1 % K*1!#0$@!Z (#*!0$@!% 1$#, @*!0#1$)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.175;0.190"/></text>
+    <text x="40" y="213" opacity="0" xml:space="preserve"><tspan class="lk">- Network Security &amp; Auto</tspan><tspan class="sc">!0$@!Z (#*!0$@!% 1$#, @*!0#1$)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.190;0.205"/></text>
+    <text x="40" y="213" opacity="0" xml:space="preserve"><tspan class="lk">- Network Security &amp; Automation (Suricata </tspan><tspan class="sc">1$#, @*!0#1$)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.205;0.220"/></text>
+    <text x="40" y="213" opacity="0" xml:space="preserve"><tspan class="p">-</tspan><tspan class="v"> Network Security &amp; Automation (Suricata IDS, Netmiko)</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.220"/></text>
+
+    <!-- Line 6: focus[2] -->
+    <text x="40" y="236" class="dim">0x2D 53 65 6C 66 2D 48 6F 73 74<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.190"/></text>
+    <text x="40" y="236" opacity="0" xml:space="preserve"><tspan class="sc">- %$*!-#@1*0$ !#0*$ % K!1#$* !0#$ %*!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.190;0.205"/></text>
+    <text x="40" y="236" opacity="0" xml:space="preserve"><tspan class="lk">- Self-</tspan><tspan class="sc">#@1*0$ !#0*$ % K!1#$* !0#$ %*!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.205;0.220"/></text>
+    <text x="40" y="236" opacity="0" xml:space="preserve"><tspan class="lk">- Self-Hosted Linux &amp; </tspan><tspan class="sc">K!1#$* !0#$ %*!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.220;0.235"/></text>
+    <text x="40" y="236" opacity="0" xml:space="preserve"><tspan class="lk">- Self-Hosted Linux &amp; Docker </tspan><tspan class="sc">!0#$ %*!</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.235;0.250"/></text>
+    <text x="40" y="236" opacity="0" xml:space="preserve"><tspan class="p">-</tspan><tspan class="v"> Self-Hosted Linux &amp; Docker Home Lab</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.250"/></text>
+
+    <!-- Line 7: certifications -->
+    <text x="24" y="259" class="dim">0x43 65 72 74<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.220"/></text>
+    <text x="24" y="259" opacity="0"><tspan class="sc">!#0$@%1*K$!0#@:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.220;0.235"/></text>
+    <text x="24" y="259" opacity="0"><tspan class="lk">cert</tspan><tspan class="sc">$@%1*K$!0#@:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.235;0.250"/></text>
+    <text x="24" y="259" opacity="0"><tspan class="lk">certificat</tspan><tspan class="sc">!0#@:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.250;0.265"/></text>
+    <text x="24" y="259" opacity="0"><tspan class="lk">certificatio</tspan><tspan class="sc">#@:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.265;0.280"/></text>
+    <text x="24" y="259" opacity="0"><tspan class="k">certifications</tspan><tspan class="p">:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.280"/></text>
+
+    <!-- Line 8: certifications[0] -->
+    <text x="40" y="282" class="dim">0x2D 43 69 73 63 6F 4E 65 74 77 6F 72 6B 69 6E<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.250"/></text>
+    <text x="40" y="282" opacity="0" xml:space="preserve"><tspan class="sc">- %*!0# #0$@!1%*K# !#0@1$%: K@X! - @#01$%!X0#*1 #$ #0$@!1%*</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.250;0.265"/></text>
+    <text x="40" y="282" opacity="0" xml:space="preserve"><tspan class="lk">- Cisco </tspan><tspan class="sc">#0$@!1%*K# !#0@1$%: K@X! - @#01$%!X0#*1 #$ #0$@!1%*</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.265;0.280"/></text>
+    <text x="40" y="282" opacity="0" xml:space="preserve"><tspan class="lk">- Cisco Networking Academy: </tspan><tspan class="sc">K@X! - @#01$%!X0#*1 #$ #0$@!1%*</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.280;0.295"/></text>
+    <text x="40" y="282" opacity="0" xml:space="preserve"><tspan class="lk">- Cisco Networking Academy: CCNA - Intro</tspan><tspan class="sc">0#*1 #$ #0$@!1%*</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.295;0.310"/></text>
+    <text x="40" y="282" opacity="0" xml:space="preserve"><tspan class="p">-</tspan><tspan class="v"> Cisco Networking Academy: CCNA - Introduction to Networks</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.310"/></text>
+
+    <!-- Line 9: next_target -->
+    <text x="24" y="305" class="dim">0x4E 65 78<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.280"/></text>
+    <text x="24" y="305" opacity="0"><tspan class="sc">@#%*_!0*#1$:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.280;0.295"/></text>
+    <text x="24" y="305" opacity="0"><tspan class="lk">next</tspan><tspan class="sc">_!0*#1$:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.295;0.310"/></text>
+    <text x="24" y="305" opacity="0"><tspan class="lk">next_tar</tspan><tspan class="sc">#1$:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.310;0.325"/></text>
+    <text x="24" y="305" opacity="0"><tspan class="lk">next_targe</tspan><tspan class="sc">$:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.325;0.340"/></text>
+    <text x="24" y="305" opacity="0"><tspan class="k">next_target</tspan><tspan class="p">:</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.340"/></text>
+
+    <!-- Line 10: next_target[0] -->
+    <text x="40" y="328" class="dim">0x2D 43 69 73 63 6F 43 43<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.310"/></text>
+    <text x="40" y="328" opacity="0" xml:space="preserve"><tspan class="sc">- !*#$0 K@X! % !0#$1@* #0$@!1%+</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.310;0.325"/></text>
+    <text x="40" y="328" opacity="0" xml:space="preserve"><tspan class="lk">- Cisco </tspan><tspan class="sc">K@X! % !0#$1@* #0$@!1%+</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.325;0.340"/></text>
+    <text x="40" y="328" opacity="0" xml:space="preserve"><tspan class="lk">- Cisco CCNA &amp; </tspan><tspan class="sc">!0#$1@* #0$@!1%+</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.340;0.355"/></text>
+    <text x="40" y="328" opacity="0" xml:space="preserve"><tspan class="lk">- Cisco CCNA &amp; CompTIA </tspan><tspan class="sc">#0$@!1%+</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.355;0.370"/></text>
+    <text x="40" y="328" opacity="0" xml:space="preserve"><tspan class="p">-</tspan><tspan class="v"> Cisco CCNA &amp; CompTIA Network+</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.370"/></text>
+
+    <!-- Line 11: contact -->
+    <text x="24" y="351" class="dim">0x43 6F 6E 74 61 63 74<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.340"/></text>
+    <text x="24" y="351" opacity="0" xml:space="preserve"><tspan class="sc">!0#$1@*: %*!0#1$*.#@!@#0$!.!0#</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.340;0.355"/></text>
+    <text x="24" y="351" opacity="0" xml:space="preserve"><tspan class="lk">contact:</tspan><tspan class="sc"> %*!0#1$*.#@!@#0$!.!0#</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.355;0.370"/></text>
+    <text x="24" y="351" opacity="0" xml:space="preserve"><tspan class="lk">contact: thanaruk</tspan><tspan class="sc">.#@!@#0$!.!0#</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.370;0.385"/></text>
+    <text x="24" y="351" opacity="0" xml:space="preserve"><tspan class="lk">contact: thanaruk.pp@</tspan><tspan class="sc">#0$!.!0#</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.385;0.400"/></text>
+    <text x="24" y="351" opacity="0" xml:space="preserve"><tspan class="k">contact</tspan><tspan class="p">:</tspan><tspan class="em"> thanaruk.pp@gmail.com</tspan><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.400"/></text>
+  </g>
+
+  <!-- Progress Bar -->
+  <rect x="24" y="372" width="572" height="3" rx="1.5" fill="#262626"/>
+  <rect x="24" y="372" width="0" height="3" rx="1.5" fill="#DC2626">
+    <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;572;572" keyTimes="0;0.400;1"/>
+  </rect>
+</svg>
