@@ -32,6 +32,7 @@
 <div align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=1000&color=9CA3AF&vCenter=true&multiline=true&repeat=false&width=700&height=140&lines=%3E+Studying+Software+Engineering%2C+Faculty+of+Eng.+%40+RMUTL+Chiang+Mai;%3E+Hands-on%3A+Cisco+Packet+Tracer%2C+topology%2C+DNS%2FVPN+%26+fiber-optics;%3E+Focus%3A+IDS%2C+Python+%2B+Netmiko+mitigation+%26+infra+analysis;%3E+Running+Ubuntu+Server+%26+Docker+home+lab+for+self-hosting;%3E+Reach+me+at+thanaruk.pp%40gmail.com" alt="About Me Multiline Typing" />
 </div>
+
 ---
 
 ### Networking & Infrastructure
